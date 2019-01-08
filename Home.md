@@ -6,6 +6,7 @@ Welcome to the beads-examples wiki!
 
 # Output platform support
 * HTML/JS  (pure ES2015 JavaScript output)
+* Server-side for browser (via Node.JS)
 * Macintosh desktop (from Mac development machines)
 * Windows desktop (from Windows development machines)
 * iOS application (via Adobe AIR SDK)
