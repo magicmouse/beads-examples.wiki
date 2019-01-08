@@ -1,15 +1,15 @@
 Welcome to the beads-examples wiki!
 
 # Development Platform support
-Macintosh OSX
-Windows 7+
+* Macintosh OSX
+* Windows 7+
 
 # Output platform support
-HTML/JS  (pure ES2015 JavaScript output)
-Macintosh desktop (from Mac development machines)
-Windows desktop (from Windows development machines)
-iOS application (via Adobe AIR SDK)
-Android application (via Adobe AIR SDK)
+* HTML/JS  (pure ES2015 JavaScript output)
+* Macintosh desktop (from Mac development machines)
+* Windows desktop (from Windows development machines)
+* iOS application (via Adobe AIR SDK)
+* Android application (via Adobe AIR SDK)
 
 
 
